@@ -1,0 +1,8 @@
+transformers
+torch
+Pillow
+requests
+sentencepiece
+protobuf
+accelerate
+google-colab
